@@ -1,4 +1,4 @@
-Set-Content -Path "C:\Users\user\OneDrive\Desktop\Internship\Task 4\README.md" -Encoding UTF8 -Value @'
+
 # Swynex MERN Stack Internship — Task 04: Test and Deploy
 
 Pre-deployment QA, defect remediation, sandbox preview deployment, and validation documentation for the simulated service marketplace project (built across Task 2 REST API and Task 3 React + Vite UI).
